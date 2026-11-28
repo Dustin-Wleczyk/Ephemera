@@ -1,0 +1,70 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:phantom_membrane"
+  },
+  "id": "hexcasting:patterns/spells/ephemera_ephemeral_flight",
+  "name": "ephemera.entry.flight",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.ephemera.patterns.spells.ephemeral_flight.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:cancelflight",
+      "input": "",
+      "op_id": "ephemera:cancelflight",
+      "output": "",
+      "text": "guide.ephemera.patterns.spells.ephemeral_flight.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getflight/type",
+      "input": "guide.ephemera.patterns.spells.ephemeral_flight.2.input",
+      "op_id": "ephemera:getflight/type",
+      "output": "guide.ephemera.patterns.spells.ephemeral_flight.2.output",
+      "text": "guide.ephemera.patterns.spells.ephemeral_flight.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getflight/remaining",
+      "input": "guide.ephemera.patterns.spells.ephemeral_flight.3.input",
+      "op_id": "ephemera:getflight/remaining",
+      "output": "guide.ephemera.patterns.spells.ephemeral_flight.3.output",
+      "text": "guide.ephemera.patterns.spells.ephemeral_flight.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 8,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

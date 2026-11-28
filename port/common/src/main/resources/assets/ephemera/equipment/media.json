@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ephemera:media"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "ephemera:media"
+      }
+    ]
+  }
+}

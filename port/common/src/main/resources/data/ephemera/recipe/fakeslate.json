@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hexcasting:slate",
+  "result": {
+    "id": "ephemera:fakeslate"
+  }
+}

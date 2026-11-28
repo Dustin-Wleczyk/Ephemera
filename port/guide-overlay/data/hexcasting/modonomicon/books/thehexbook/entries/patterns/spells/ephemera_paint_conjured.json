@@ -1,0 +1,55 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "hexcasting:uuid_colorizer"
+  },
+  "id": "hexcasting:patterns/spells/ephemera_paint_conjured",
+  "name": "hexcasting.action.ephemera:paintconjured",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:paintconjured",
+      "input": "guide.ephemera.patterns.spells.paint_conjured.0.input",
+      "op_id": "ephemera:paintconjured",
+      "output": "",
+      "text": "guide.ephemera.patterns.spells.paint_conjured.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.ephemera.patterns.spells.paint_conjured.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.ephemera.patterns.spells.paint_conjured.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 6,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

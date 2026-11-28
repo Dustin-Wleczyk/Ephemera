@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/beholderface/Ephemera.git",
+  "pinned_revision": "106f17fe1c53b223a3f11cdd367868907c44fa61",
+  "original_notice_files": {
+    "LICENSE": "5f9e6b791daf0a2ab7faa6c6fee7c463fb2bb218bfac3e4c59811df5f7a570dd"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "ephemera-0.3.2+26.3.1.dev.sha256-94535be34486.jar",
+  "reference_rc3_sha256": "94535be344865598d89173a3546e99d783571e69d9ba0b651a4dcbda3d7c0917",
+  "upstream_author_attribution": "beholderface (2024)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

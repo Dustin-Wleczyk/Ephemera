@@ -1,0 +1,20 @@
+// These generated inputs reproduce the RGB guide payload during relocation.
+def overlay = layout.projectDirectory.dir('guide-overlay')
+def ownerName = project.name
+if (ownerName == 'miehex') overlay = rootProject.layout.projectDirectory.dir('addons/miehex/guide-overlay')
+if (overlay.asFile.isDirectory()) {
+    tasks.named('processResources', ProcessResources) {
+        inputs.dir(overlay).withPathSensitivity(PathSensitivity.RELATIVE)
+        doLast {
+            def targetRoot = destinationDir.toPath()
+            def sourceRoot = overlay.asFile.toPath()
+            fileTree(overlay).visit { entry ->
+                if (!entry.directory) {
+                    def target = targetRoot.resolve(sourceRoot.relativize(entry.file.toPath()))
+                    java.nio.file.Files.createDirectories(target.parent)
+                    java.nio.file.Files.copy(entry.file.toPath(), target, java.nio.file.StandardCopyOption.REPLACE_EXISTING)
+                }
+            }
+        }
+    }
+}

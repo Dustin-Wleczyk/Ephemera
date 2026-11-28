@@ -1,0 +1,159 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:potion"
+  },
+  "id": "hexcasting:patterns/ephemera_spells/status_iotas",
+  "name": "ephemera.entry.status_iotas",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.ephemera.patterns.spells.status_iotas.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getstatus",
+      "input": "guide.ephemera.patterns.spells.status_iotas.1.input",
+      "op_id": "ephemera:getstatus",
+      "output": "guide.ephemera.patterns.spells.status_iotas.1.output",
+      "text": "guide.ephemera.patterns.spells.status_iotas.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getstatuscategory",
+      "input": "guide.ephemera.patterns.spells.status_iotas.2.input",
+      "op_id": "ephemera:getstatuscategory",
+      "output": "guide.ephemera.patterns.spells.status_iotas.2.output",
+      "text": "guide.ephemera.patterns.spells.status_iotas.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getstatusduration",
+      "input": "guide.ephemera.patterns.spells.status_iotas.3.input",
+      "op_id": "ephemera:getstatusduration",
+      "output": "guide.ephemera.patterns.spells.status_iotas.3.output",
+      "text": "guide.ephemera.patterns.spells.status_iotas.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getstatuslevel",
+      "input": "guide.ephemera.patterns.spells.status_iotas.4.input",
+      "op_id": "ephemera:getstatuslevel",
+      "output": "guide.ephemera.patterns.spells.status_iotas.4.output",
+      "text": "guide.ephemera.patterns.spells.status_iotas.4.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getbystatussingle",
+      "input": "guide.ephemera.patterns.spells.status_iotas.5.input",
+      "op_id": "ephemera:getbystatussingle",
+      "output": "guide.ephemera.patterns.spells.status_iotas.5.output",
+      "text": "guide.ephemera.patterns.spells.status_iotas.5.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getbystatus",
+      "input": "guide.ephemera.patterns.spells.status_iotas.6.input",
+      "op_id": "ephemera:getbystatus",
+      "output": "guide.ephemera.patterns.spells.status_iotas.6.output",
+      "text": "guide.ephemera.patterns.spells.status_iotas.6.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getbystatusinverse",
+      "input": "guide.ephemera.patterns.spells.status_iotas.7.input",
+      "op_id": "ephemera:getbystatusinverse",
+      "output": "guide.ephemera.patterns.spells.status_iotas.7.output",
+      "text": "guide.ephemera.patterns.spells.status_iotas.7.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getabsorption",
+      "input": "guide.ephemera.patterns.spells.status_iotas.8.input",
+      "op_id": "ephemera:getabsorption",
+      "output": "guide.ephemera.patterns.spells.status_iotas.8.output",
+      "text": "guide.ephemera.patterns.spells.status_iotas.8.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:removestatus",
+      "input": "guide.ephemera.patterns.spells.status_iotas.9.input",
+      "op_id": "ephemera:removestatus",
+      "output": "",
+      "text": "guide.ephemera.patterns.spells.status_iotas.9.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_10",
+      "text": "guide.ephemera.patterns.spells.status_iotas.10.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

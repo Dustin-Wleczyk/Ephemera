@@ -1,0 +1,33 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:glass"
+  },
+  "id": "hexcasting:patterns/great_spells/ephemera_patterns/spells/great/invisibility",
+  "name": "ephemera.entry.invisibility",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:invisibility",
+      "input": "guide.ephemera.patterns.spells.great.invisibility.0.input",
+      "op_id": "ephemera:invisibility",
+      "output": "",
+      "text": "guide.ephemera.patterns.spells.great.invisibility.0.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

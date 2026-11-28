@@ -1,0 +1,59 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:paper"
+  },
+  "id": "hexcasting:patterns/spells/ephemera_reveal_other",
+  "name": "ephemera.entry.revealtoother",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:revealtoother",
+      "input": "guide.ephemera.patterns.spells.reveal_other.0.input",
+      "op_id": "ephemera:revealtoother",
+      "output": "",
+      "text": "guide.ephemera.patterns.spells.reveal_other.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getrevealcost",
+      "input": "guide.ephemera.patterns.spells.reveal_other.1.input",
+      "op_id": "ephemera:getrevealcost",
+      "output": "guide.ephemera.patterns.spells.reveal_other.1.output",
+      "text": "guide.ephemera.patterns.spells.reveal_other.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:clearrevealcost",
+      "input": "",
+      "op_id": "ephemera:clearrevealcost",
+      "output": "",
+      "text": "guide.ephemera.patterns.spells.reveal_other.2.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 6,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

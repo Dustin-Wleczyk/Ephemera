@@ -1,0 +1,94 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:iron_chain"
+  },
+  "id": "hexcasting:patterns/spells/ephemera_network",
+  "name": "ephemera.entry.network",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.ephemera.patterns.spells.network.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:networkscan",
+      "input": "guide.ephemera.patterns.spells.network.1.input",
+      "op_id": "ephemera:networkscan",
+      "output": "guide.ephemera.patterns.spells.network.1.output",
+      "text": "guide.ephemera.patterns.spells.network.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:networktp",
+      "input": "guide.ephemera.patterns.spells.network.2.input",
+      "op_id": "ephemera:networktp",
+      "output": "",
+      "text": "guide.ephemera.patterns.spells.network.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe_id_1": "ephemera:relay_tp_detector",
+      "text": "guide.ephemera.patterns.spells.network.3.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "recipe_id_1": "ephemera:relay_index",
+      "text": "guide.ephemera.patterns.spells.network.4.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:networkindex",
+      "input": "guide.ephemera.patterns.spells.network.5.input",
+      "op_id": "ephemera:networkindex",
+      "output": "guide.ephemera.patterns.spells.network.5.output",
+      "text": "guide.ephemera.patterns.spells.network.5.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 19,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

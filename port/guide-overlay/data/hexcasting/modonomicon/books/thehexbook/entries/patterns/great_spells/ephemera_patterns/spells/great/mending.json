@@ -1,0 +1,70 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:enchanted_book"
+  },
+  "id": "hexcasting:patterns/great_spells/ephemera_patterns/spells/great/mending",
+  "name": "ephemera.entry.mending",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:repair",
+      "input": "guide.ephemera.patterns.spells.great.mending.0.input",
+      "op_id": "ephemera:repair",
+      "output": "",
+      "text": "guide.ephemera.patterns.spells.great.mending.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.ephemera.patterns.spells.great.mending.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getdurabilitymainhand",
+      "input": "",
+      "op_id": "ephemera:getdurabilitymainhand",
+      "output": "guide.ephemera.patterns.spells.great.mending.2.output",
+      "text": "guide.ephemera.patterns.spells.great.mending.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "ephemera:getdurabilityoffhand",
+      "input": "",
+      "op_id": "ephemera:getdurabilityoffhand",
+      "output": "guide.ephemera.patterns.spells.great.mending.3.output",
+      "text": "guide.ephemera.patterns.spells.great.mending.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 3,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "E": "minecraft:ender_pearl",
+    "S": "hexcasting:slate_block",
+    "C": "hexcasting:charged_amethyst"
+  },
+  "pattern": [
+    " E ",
+    "SSS",
+    "SCS"
+  ],
+  "result": {
+    "id": "ephemera:relay_tp_detector"
+  }
+}

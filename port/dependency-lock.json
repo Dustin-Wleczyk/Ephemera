@@ -1,0 +1,35 @@
+[
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0-dev.551b2deca384/hexcasting-1.0.0-dev.551b2deca384.jar",
+    "sha256": "551b2deca384a831e313b2edeb4b32c225855ae9ed24adde4951932311bdc91f"
+  },
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0-dev.551b2deca384/hexcasting-1.0.0-dev.551b2deca384.pom",
+    "sha256": "0c715be5e90ca42a64c26230c53e548bbabe56832ed2cfca5aea934956088dba"
+  },
+  {
+    "coordinate": "org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef",
+    "path": "org/hexcasting/addons/fixture/moreiotas/0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef/moreiotas-0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef.jar",
+    "sha256": "52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef",
+    "scope": "ephemera-runtime",
+    "runtimeName": "moreiotas-0.1.2+26.3.1.jar"
+  },
+  {
+    "coordinate": "maven.modrinth:geckolib:5.5.7",
+    "path": "maven/modrinth/geckolib/5.5.7/geckolib-5.5.7.jar",
+    "runtimeName": "geckolib-5.5.7.jar",
+    "scope": "ephemera-runtime",
+    "sha256": "0ec0677c0e2f24fd5925aabe999dd2af2393662a26b16b00f688cf38838b08e3"
+  },
+  {
+    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
+    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41/hexal-0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41.jar",
+    "runtimeName": "hexal-0.3.1+26.3.1.jar",
+    "sha256": "4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
+    "scope": "ephemera-runtime"
+  }
+]
