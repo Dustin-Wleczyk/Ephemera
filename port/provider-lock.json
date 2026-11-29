@@ -1,8 +1,8 @@
 [
   {
-    "coordinate": "org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef",
-    "path": "org/hexcasting/addons/fixture/moreiotas/0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef/moreiotas-0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef.jar",
-    "sha256": "52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef",
+    "coordinate": "org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5",
+    "path": "org/hexcasting/addons/fixture/moreiotas/0.1.2+26.3.1.r34.b22010d34be5/moreiotas-0.1.2+26.3.1.r34.b22010d34be5.jar",
+    "sha256": "b22010d34be5f102fb53a581b61bb2f2c98eaa11b4a68b5012c503daca08ea74",
     "scope": "ephemera-runtime",
     "runtimeName": "moreiotas-0.1.2+26.3.1.jar"
   },
@@ -14,10 +14,10 @@
     "sha256": "0ec0677c0e2f24fd5925aabe999dd2af2393662a26b16b00f688cf38838b08e3"
   },
   {
-    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
-    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41/hexal-0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41.jar",
+    "coordinate": "org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.r34.568681200796",
+    "path": "org/hexcasting/addons/fixture/hexal/0.3.1+26.3.1.r34.568681200796/hexal-0.3.1+26.3.1.r34.568681200796.jar",
     "runtimeName": "hexal-0.3.1+26.3.1.jar",
-    "sha256": "4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41",
+    "sha256": "568681200796bc2a7eb120f59e48745a5f966120b8f9268e5eb5c75f929b2704",
     "scope": "ephemera-runtime"
   }
 ]

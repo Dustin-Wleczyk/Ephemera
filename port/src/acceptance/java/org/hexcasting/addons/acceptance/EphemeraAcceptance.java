@@ -1,5 +1,9 @@
 package org.hexcasting.addons.acceptance;
 
+import net.neoforged.neoforge.server.ServerLifecycleHooks;
+import java.util.Objects;
+import at.petrak.hexcasting.common.casting.PatternRegistryManifest;
+import at.petrak.hexcasting.api.mod.HexTags;
 import at.petrak.hexcasting.api.HexAPI;
 import at.petrak.hexcasting.api.pigment.FrozenPigment;
 import at.petrak.hexcasting.common.blocks.entity.BlockEntityConjured;
@@ -126,7 +130,12 @@ public final class EphemeraAcceptance {
     @SuppressWarnings("unchecked")
     private static HexPattern pattern(String name) {
         var actions = (Registry<ActionRegistryEntry>) BuiltInRegistries.REGISTRY.getValue(HexRegistries.ACTION.identifier());
-        return actions.getValue(Identifier.parse(name)).prototype();
+        var action = actions.get(Identifier.parse(name)).orElseThrow();
+        if (!action.is(HexTags.Actions.PER_WORLD_PATTERN)) {
+            return action.value().prototype();
+        }
+        var world = ServerLifecycleHooks.getCurrentServer().overworld();
+        return Objects.requireNonNull(PatternRegistryManifest.getCanonicalStrokesPerWorld(action.key(), world));
     }
 
     private static TreeList<Iota> cast(ServerPlayer player, String name, boolean expected, Iota... args) {
