@@ -1,6 +1,6 @@
 # Ephemera for NeoForge 26.3
 
-**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/beholderface/Ephemera) · [Pinned source and original notices](https://github.com/beholderface/Ephemera/tree/106f17fe1c53b223a3f11cdd367868907c44fa61)
+**Unofficial port for Minecraft 26.3, NeoForge 26.3.0.98 through 26.3.0.102 and Java 25.** All credit for the original project goes to its original owners, authors and credited contributors. [Original project](https://github.com/beholderface/Ephemera) · [Pinned source and original notices](https://github.com/beholderface/Ephemera/tree/106f17fe1c53b223a3f11cdd367868907c44fa61)
 
 Please do not open pull requests on this fork. Send proposed changes for the original project to its maintainers under their contribution rules. Report problems specific to the NeoForge 26.3 port in this fork’s issue tracker when enabled. See the original material below for its authors, artist, translation, and contributor credits and relative asset links. Recorded attribution: beholderface (2024)
 
@@ -15,7 +15,7 @@ cd port
 ./gradlew "-PhexLocalMaven=${HEXPORT_MAVEN:?Set HEXPORT_MAVEN to the extracted maven directory}" :jar
 ```
 
-In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 profile’s `mods/` directory.
+In Windows PowerShell, run `cd port` followed by `.\gradlew.bat "-PhexLocalMaven=$env:HEXPORT_MAVEN" :jar`. The gameplay JAR appears in `port/build/libs/` relative to the repository root. Copy that JAR and its required mods into a fresh NeoForge 26.3.0.98 through 26.3.0.102 profile’s `mods/` directory.
 
 ### Required runtime dependencies
 
@@ -30,10 +30,10 @@ Oneironaut for painted lanterns
 
 ### Pinned local build and verification inputs
 
-- `at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384` (pinned-base)
+- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r34.e4eb6b46ee9b` (pinned-base)
 - `maven.modrinth:geckolib:5.5.7` (ephemera-runtime)
-- `org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.sha256-4b28bcf1368030bc346324e34eea278f697d66ccd5cc9b406665cf9284085b41` (ephemera-runtime)
-- `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.sha256-52003067f183ad87db2809d83c93c907884a0f52da301186330be7ccd622e7ef` (ephemera-runtime)
+- `org.hexcasting.addons.fixture:hexal:0.3.1+26.3.1.r34.568681200796` (ephemera-runtime)
+- `org.hexcasting.addons.fixture:moreiotas:0.1.2+26.3.1.r34.b22010d34be5` (ephemera-runtime)
 
 ## Notices
 
@@ -45,3 +45,7 @@ The original notice and upstream authoring files are retained at their original 
 # Ephemera
 
 Assorted hexcasting things.
+
+## Build inputs from public sources
+
+To prepare the locked dependencies from public sources, use the [Hex Casting bootstrap](https://github.com/Dustin-Wleczyk/HexMod/blob/neoforge-26.3/port/README.md#build-from-source) with this port and its producer checkouts. Pass its Maven directory to the documented wrapper command.

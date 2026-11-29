@@ -53,3 +53,7 @@ tasks.named('runAcceptanceServer') {
 }
 
 apply from: rootProject.file('gradle/guide-overlay.gradle')
+
+dependencies {
+    acceptanceCompileOnly 'com.klikli_dev:modonomicon-26.3-neoforge:2.23.1'
+}
